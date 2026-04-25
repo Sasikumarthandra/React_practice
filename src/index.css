@@ -1,44 +1,83 @@
-body{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
 
-.color-picker-container{
-    display:flex;
-    flex-direction: column;
-    align-items: center;
 
-}
-h1{
-    margin:50px;
-    font-size: 3rem;
-}
-.color-display{
-    width:300px;
-    height:300px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border: 5px solid gray;
-    border-radius: 25px;
-    margin-bottom: 25px;
-    transition: 0.25 ease;
-}
-.color-display p{
-    color:aquamarine;
-    font-size: 2rem;
-    text-align: centre;
-}
-label{
-    font-size:1.5rem;
-    font-weight: bold;
-    margin-bottom: 10px;
+.stopwatch {
+  background: #2c2c3e;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 300px;
 }
 
-input[type="color"]{
-    width:75px;
-    height:50px;
-    padding:5px;
-    border-radius:10px;
-    border:3px solid;
+
+.displayTime {
+  font-size: 3rem;
+  color: #00e6e6;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+
+.controls button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+
+.start-btn {
+  background: #28a745;
+  color: white;
+}
+
+.start-btn:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+.stop-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.stop-btn:hover {
+  background: #c82333;
+  transform: scale(1.05);
+}
+
+
+.reset-btn {
+  background: #ffc107;
+  color: black;
+}
+
+.reset-btn:hover {
+  background: #e0a800;
+  transform: scale(1.05);
+}
+
+.controls button:active {
+  transform: scale(0.95);
 }

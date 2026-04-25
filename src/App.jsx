@@ -1,9 +1,9 @@
-import FavBikes from "./FavBikes";
+import Stopwatch from "./Stopwatch";
 
 function App() {
   return (
     <div>
-      <FavBikes />
+      <Stopwatch/>
     </div>
   );
 }
